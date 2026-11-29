@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/Samaira/OneDrive/New folder/FixNear/frontend",
+  "configFile": null,
+  "mode": "development",
+  "pid": 27244,
+  "startTime": "win32:639315335033109450",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
